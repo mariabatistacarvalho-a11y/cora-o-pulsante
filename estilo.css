@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.pulsante{
+    background-color: red;
+    position: relative;
+    height: 100;
+    width: 100px;
+    transform: rotate(-45deg) scale(1);
+    animation: pulsar 1s ease-in infinite;
+}
+.pulsante::after{
+    background-color: blue;
+    content: :'';
+    border-radius
+    position: absolute;
+    top: -50%;
+    left: 0;
+    height: 100px;
+    width: 100px;
+}
+.pulsante::before{
+    background-color: black;
+    content: '';
+border-radius: 50%;
+position: absolute;
+top: 0%;
+right: -50px;
+height: 100px;
+width: 100px;
+}
+@keyframes pulsar {
+    0%{
+
+    transform: rotate(-45deg) scale(1)
+        
+    }
+    50%{
+        transform: rotate(-45deg) scale(3)
+        
+    }
+    100%{
+        transform: rotate(-45deg) scale(1);
+    }
+}
